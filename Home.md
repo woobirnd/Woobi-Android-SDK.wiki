@@ -1,1 +1,1 @@
-Welcome to the Woobi-Android-SDK wiki!
+# [Integrating the SDK](Integrating-the-SDK)
