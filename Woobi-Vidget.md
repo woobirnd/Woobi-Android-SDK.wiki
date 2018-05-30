@@ -9,10 +9,11 @@ Woobi Vidget Ad needs an ad instance to reveal its API. To create an ad instance
 Following instance creation, configure the ad as you prefer, example setters:  
 `private String mClientId;`  
 
+## Ad API
 To present Woobi Vidget Ad, the following API should be activated:
 `mWoobiVidgetAd.getAndShow();`  
 
-### Parameters explained:
+#### Parameters explained:
 **`appId:`** The application id as provided in Woobi management system.  
 **`clientId:`** the unique user id. If you do not have the clientId please pass null.  
 
