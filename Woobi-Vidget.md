@@ -4,7 +4,7 @@ A single incentivised video ad.
 ### General
 `Woobi.init()` - to optimize the call to any API method, please call the init method in your app as soon as possible. This call carries the required operations for a clean and working state.  
 Woobi Vidget Ad needs an ad instance to reveal its API. To create an ad instance use the following code:  
-`mWoobiVidgetAd = Woobi.getWoobiVidgetAd(Activity activity, String appId);`  
+`WoobiVidgetAd mWoobiVidgetAd = Woobi.getWoobiVidgetAd(Activity activity, String appId);`  
 
 Following instance creation, configure the ad as you prefer, example setters:  
 `private String mClientId;`  
