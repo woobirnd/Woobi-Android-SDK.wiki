@@ -6,11 +6,11 @@ Woobi's SDK and the demo app use the ‘android-support’ library V4. In case t
 ### Integrate
 Adding the woobi jar to your project Build Path  
 These are the main steps required in order to add the SDK to your build path.  
-1. Copy the ‘woobi_android_sdk.jar’ into the lib directory in your Android project, which is usually located in the root directory of your project (if it doesn't exist please create one). 
+1. Copy the ‘woobi_android_sdk.jar’ into the library directory in your Android project, which is usually located in the root directory of your project (if it doesn't exist please create one). 
 1. Add woobi_android_sdk.jar to your build path.  
 
 ### Editing your manifest file:
-After the SDK was successfully added to the project’s build Path, add the following permissions inside the root element of the manifest file:  
+After the SDK has been successfully added to the project’s build Path, add the following permissions inside the root element of the manifest file:  
 `<uses-permission android:name="android.permission.INTERNET" />`  
 `<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />`  
 `<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />`  
