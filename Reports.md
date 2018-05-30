@@ -35,7 +35,7 @@ List of optional counters:
 * ssp_bids - number of times the request where filled
 * vast_complete - number of completed video views  
 
-**For your convince, here are 2 most common use of the reports:**
+**For your convenience, here are 2 most common uses of the reports:**
 1. Report with date, country and requests:  
 http://api.ssp.woobi.com/report?_token=PLACE_TOKEN_HERE&counters=ssp_requests&dimensions=country,date&where.date.start=2018-01-01&where.date.end=2018-01-01&export=csv
 1. Report with date, requests, vast start, vast complete, vast impressions, cost:  
