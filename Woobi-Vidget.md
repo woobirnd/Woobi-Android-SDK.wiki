@@ -1,5 +1,5 @@
 ## Woobi Vidget
-A single incentivised video ad.  
+A single incentivized video ad.  
 
 ### General
 `Woobi.init()` - to optimize the call to any API method, please call the init method in your app as soon as possible. This call carries the required operations for a clean and working state.  
