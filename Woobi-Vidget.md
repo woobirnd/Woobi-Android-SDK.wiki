@@ -14,8 +14,8 @@ To present Woobi Vidget Ad, the following API should be activated:
 `mWoobiVidgetAd.getAndShow();`  
 
 #### Parameters explained:
-**`appId:`** The application id as provided in Woobi management system.  
-**`clientId:`** the unique user id. If you do not have the clientId please pass null.  
+**`appId:`** The application id as provided by your dedicated account manager.  
+**`clientId:`** The unique user id. If you do not have the clientId please pass null.  
 
 ### Precache
 To precache Woobi Vidget Ad:  
