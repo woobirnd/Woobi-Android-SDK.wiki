@@ -3,7 +3,11 @@
 
 Your application can be setup and approved by your dedicated account manager.  
 
-In order to setup the application and receive your app ID, you must provide the following information to your account manager: App name - The app name as shown in the Appstore. Min CPM - this will be the floor pricing you are willing to start receiving video. This can be adjusted at any time. If you do not wish to setup a min CPM, an automatic min price of $0.01 will be setup.  
+In order to setup the application and receive your app ID, you must provide the following information to your account manager:
+App name - The app name as shown in the Appstore.
+App Bundle - For Android, please send the bundle ID. For iOS, please send the bundle as well as the store ID.
+Min CPM - this will be the floor pricing you are willing to start receiving video.
+This can be adjusted at any time. If you do not wish to setup a min CPM, an automatic min price of $0.01 will be setup.  
 
 ### Setting up a Postback URL
 Postback is relevant for Video Ad formants: Vidget  
@@ -31,5 +35,5 @@ User Id - user_id
 > http://YourServer.com/Woobi/callback_for_Woobi.php?user_id=${USER_ID}device_ip=${DEVICE_IP}&device_ifa=${DEVICE_IDFA}&app_bundle=${APP_BUNDLE}&app_name=${APP_NAME}&ip=${IP}  
 
 Note:  
-You must setup in advanced how many credits\items you would like to reward the users for watching the videos. This must be setup on your side.  
+You must setup in advanced, on your side, how many credits\items you would like to reward the users for watching the videos.
 Video length is setup at 90 seconds automatically unless requested differently.  
