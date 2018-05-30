@@ -2,9 +2,9 @@
 The instructions described in the previous step are written for Eclipse but a minor difference exists with the Android Studio integration.
 
 ### Including the Woobi SDK Jar in your project  
-Android Studio uses Gradle in the build process of a project. To include the  Woobi SDK Jar file you must first add the SDK Jar to the project (see bellow) and then add it to the Gradle compilation order set.  
+Android Studio uses Gradle in the build process of a project. To include the  Woobi SDK Jar file you must first add the SDK Jar to the project (see below) and then add it to the Gradle compilation order set.  
 
-* Copy the .jar file to clipboard then add it to libs folder. To see libs folder in the project, choose the project from combobox above the folders. then right click on the .jar file and click add as a library then choose a module then ok. You can see the .jar file in build.gradle file within dependencies block.
+* Copy the .jar file to clipboard then add it to libs folder. To see libs folder in the project, choose the project from combobox above the folders. Then, right click on the .jar file and click add as a library then choose a module then ok. You can see the .jar file in build.gradle file within dependencies block.
 
 * In order to make sure the ‘application level build.gradle’ file “knows” the 3rd party Jar file (Note: Android Studio projects also have a project level build.gradle file. The file we want to change should be present in the /app folder in your project). The following line tells Gradle to include all jars inside the libs folder in the compilation process, please add it if not already present, inside the dependencies {} declaration:  
 `compile fileTree(dir: 'libs', include: ['*.jar’])`
