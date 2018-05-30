@@ -36,4 +36,5 @@ User Id - user_id
 
 Note:  
 You must setup in advanced, on your side, how many credits\items you would like to reward the users for watching the videos.
+
 Video length is setup at 90 seconds automatically unless requested differently.  
