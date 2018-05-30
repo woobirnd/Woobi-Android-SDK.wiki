@@ -1,4 +1,4 @@
-## Woobi Vidget with DMA support
+## Woobi Vidget
 A single incentivised video ad.  
 
 ### General
