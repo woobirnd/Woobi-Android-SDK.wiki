@@ -29,4 +29,10 @@ To precache Woobi Vidget Ad:
 To show a precached Vidget Ad:  
 `mWoobiVidgetAd.show();`  
 
+### Custom Params
+Parameters as JSONObject that Woobi passes to the RTB server. This can be null if no parameters added.  
+You can add the custom params to the ad:  
+`JSONObject customParams = new JSONObject();`  
+`mWoobiVidgetAd.setCustomParams(customParams);`  
+
 In any case of confusion or doubt feel free to consult the code in the demo application inside the extension zip file.  
